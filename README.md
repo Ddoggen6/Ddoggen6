@@ -59,10 +59,9 @@ I prefer practical experimentation, debugging, and building projects over simply
   <img src="https://img.shields.io/badge/Notion-FFFFFF?style=for-the-badge&logo=notion&logoColor=black" alt="Notion" />
 </p>
 
-### Networking and security
+### Tools for Networking
 
 <p>
-  <img src="https://img.shields.io/badge/Networking-C62838?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking" />
   <img src="https://img.shields.io/badge/Nmap-8B0000?style=for-the-badge&logo=linux&logoColor=white" alt="Nmap" />
   <img src="https://img.shields.io/badge/Wireshark-C62838?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
 </p>
